@@ -30,8 +30,4 @@ https://adam.ci/train/goals-do-not-work/
 
 ## books
 
-The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail
 
-The Innovator's Solution: Creating and Sustaining Successful Growth
-
-The Innovator's DNA: Mastering the Five Skills of Disruptive Innovators
