@@ -16,7 +16,6 @@ Looking for Spinoza, Joy, Sorrow, and the Feeling Brain
 
 ## links
 
-https://adam.ci/train/goals-do-not-work/
 
 ## prompts
 
