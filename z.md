@@ -31,7 +31,3 @@ https://quaily.com/shixingcuowu
 
 
 ## books
-
-The Arrival of the Fittest: How Nature Innovates
-
-Life Finds a Way: What Evolution Teaches Us About Creativity
