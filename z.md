@@ -20,6 +20,8 @@ https://www.louiscard.com/category/newsletter
 
 https://quaily.com/shixingcuowu
 
+https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/
+
 ## prompts
 
 这个领域的顶尖专业人士会做什么？他们会从哪些最原始的材料起步？他们会用什么具体的方法和工具？
