@@ -16,7 +16,6 @@ Looking for Spinoza, Joy, Sorrow, and the Feeling Brain
 
 ## links
 
-https://quaily.com/shixingcuowu
 
 ## prompts
 
